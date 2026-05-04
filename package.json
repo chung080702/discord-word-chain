@@ -1,0 +1,14 @@
+{
+  "name": "world-chain",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Discord Activity: English word-chain game (MVP)",
+  "workspaces": ["server", "client"],
+  "scripts": {
+    "dev:server": "npm run dev -w server",
+    "dev:client": "npm run dev -w client",
+    "build": "npm run build -w client && npm run build -w server",
+    "start": "npm run start -w server",
+    "typecheck": "npm run typecheck -w server && npm run typecheck -w client"
+  }
+}
